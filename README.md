@@ -28,8 +28,7 @@ Perfect for a real-world small-to-medium clinic digital transformation.
 
 ## ER Diagram
 
-### View Interactive Diagram
-**[Clinic-erd](/Clinic-Appointment-Diagnostics-Platform.png)**
+![Clinic ER Diagram](Clinic-Appointment-Diagnostics-Platform.png)
 
 ### Diagram-as-Code
 
